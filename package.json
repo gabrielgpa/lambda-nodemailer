@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "claudia-api-builder": "3.0.0",
-    "nodemailer": "^7.0.7",
+    "nodemailer": "^8.0.5",
     "nodemailer-smtp-transport": "^2.7.4"
   }
 }
